@@ -10,10 +10,10 @@ Created on Thu Jun 30 14:46:06 2022
 # カンマや改行を空白に置き換え、単純なCSV形式で出力
 
 
-DATA_PATH = 'C:\\Users\\honri\\Desktop\\Class_TextData\\test\\' #データのディレクトリを指定
+DATA_PATH = '/Users/ishiirian/Downloads/' #データのディレクトリを指定
 encoding = 'utf-8' #文字コード　→シフトJISは'shift_jis'（非推奨）
 infile = DATA_PATH + 'all.csv' #入力ファイル:　複雑なExcelファイル
-workfile1 = DATA_PATH + 'all1.csv' #出力ファイル: 簡単なExcelファイル
+workfile1 = './all1.csv' #出力ファイル: 簡単なExcelファイル
 
 #定義：複雑なExcelファイルを読み込むための独自関数
 import pandas as pd
