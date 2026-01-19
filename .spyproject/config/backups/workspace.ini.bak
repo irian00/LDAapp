@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['main03_LDA_tomoto.py', 'combine.py', '..\\Users\\honri\\Downloads\\Demo20240322 (1)\\main02_IndexingByJanome.py', 'tomoto.py', 'CA.py', 'main03_LDA.py', 'CA_jisaku.py', 'main01_ReadCsvFile.py', 'plotter.py', 'main03_AHC_MDS_CA.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+
